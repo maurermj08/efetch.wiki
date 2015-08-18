@@ -24,6 +24,7 @@ This utility provides an easy to use interface into Digital Forensics Virtual Fi
 * Returns: a string listing of all files and directories in the provided directory
 
 `system32_file_list = dfvfs_util.listDir("/Windows/System32/")`
+
 `list_everything = dfvfs_util.listDir("/", True)`
 
 **fileExists(full_path)**
