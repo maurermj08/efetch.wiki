@@ -12,12 +12,13 @@ This utility provides an easy to use interface into Digital Forensics Virtual Fi
 
 ### Methods
 
-**getFile(full_path)**
+**getFile(full_path, ignore_case=False)**
 * Full Path: Full path to the file to get
+* Ignore Case: If true the search is not case sensitive
 * Returns: a file-like object (instance of file_io.FileIO) or None if not found
 
-`hosts_file = dfvfs_util.getFile("/Windows/System32/Drivers/etc/hosts")`
-
+`hosts_file = dfvfs_util.GetFile("/WINDOWS/system32/drivers/etc/hosts")`
+`hosts_file = dfvfs_util.GetFile("/windows/SYSTEM32/dRiVeRs/eTc/HOSTs", True)`
 **listDir(dir_path, recursive=False)**
 * Directory Path: The path to the directory to list
 * Recursive: Lists the provided directory and all sub directories
