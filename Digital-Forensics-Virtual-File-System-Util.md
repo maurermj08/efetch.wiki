@@ -12,7 +12,7 @@ This utility provides an easy to use interface into Digital Forensics Virtual Fi
 
 ### Methods
 
-**getFile(full_path, ignore_case=False)**
+**GetFile(full_path, ignore_case=False)**
 * Full Path: Full path to the file to get
 * Ignore Case: If true the search is not case sensitive
 * Returns: a file-like object (instance of file_io.FileIO) or None if not found
@@ -20,30 +20,30 @@ This utility provides an easy to use interface into Digital Forensics Virtual Fi
 `hosts_file = dfvfs_util.GetFile("/WINDOWS/system32/drivers/etc/hosts")`
 `hosts_file = dfvfs_util.GetFile("/windows/SYSTEM32/dRiVeRs/eTc/HOSTs", True)`
 
-**listDir(dir_path, recursive=False)**
+**ListDir(dir_path, recursive=False)**
 * Directory Path: The path to the directory to list
 * Recursive: Lists the provided directory and all sub directories
 * Returns: a list of all the file full paths and directory paths in the provided directory
 
-`system32_file_list = dfvfs_util.listDir("/Windows/System32/")`
+`system32_file_list = dfvfs_util.ListDir("/Windows/System32/")`
 
-`list_everything = dfvfs_util.listDir("/", True)`
+`list_everything = dfvfs_util.ListDir("/", True)`
 
-**fileExists(full_path)**
+**FileExists(full_path)**
 * Full Path: Full path to the file to check
 * Returns: True if found False if not found 
 
-**dirExists(dir_path)**
+**DirExists(dir_path)**
 * Directory Path: The path to the directory to check
 * Returns: True if found False if not found
 
-**searchForFiles(file_name, dir_path='/', recursive=True)**
+**SearchForFiles(file_name, dir_path='/', recursive=True)**
 * File Name: Name of the file to search for
 * Directory Path: Directory to search
 * Recursive: If true, searches Directory Path and all sub directories
 * Returns: List of full path's to matching files or None for no matches
 
-**searchForDirs(dir_name, path='/', recursive=True)**
+**SearchForDirs(dir_name, path='/', recursive=True)**
 * Directory Name: Name of the directory to search for
 * Directory Path: Directory to search
 * Recursive: If true, searches Directory Path and all sub directories
