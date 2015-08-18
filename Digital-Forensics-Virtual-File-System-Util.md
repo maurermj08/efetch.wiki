@@ -8,7 +8,16 @@ This utility provides an easy to use interface into Digital Forensics Virtual Fi
 
 DfvfsUtil(source)
 * Source: Full path to the image/folder to open with dfvfs
+
 `dfvfs_util = DfvfsUtil("/mnt/ewf_mount1/ewf1")`
 
+### Methods
+
+getFile()
+listDir
+fileExists
+dirExists
+findDir
+findFile
 
 
