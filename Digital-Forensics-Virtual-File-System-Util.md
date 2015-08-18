@@ -16,12 +16,15 @@ This utility provides an easy to use interface into Digital Forensics Virtual Fi
 * Full Path: Full path to the file to get
 * Returns: a file-like object (instance of file_io.FileIO) or None if not found
 
-`hosts_file = dfvfs_util.getFile("/Windows/System32/Drivers/etc/hosts")
+`hosts_file = dfvfs_util.getFile("/Windows/System32/Drivers/etc/hosts")`
 
 **listDir(dir_path, recursive=False)**
 * Directory Path: The path to the directory to list
 * Recursive: Lists the provided directory and all sub directories
 * Returns: a string listing of all files and directories in the provided directory
+
+`system32_file_list = dfvfs_util.listDir("/Windows/System32/")`
+`list_everything = dfvfs_util.listDir("/", True)`
 
 **fileExists(full_path)**
 * Full Path: Full path to the file to check
