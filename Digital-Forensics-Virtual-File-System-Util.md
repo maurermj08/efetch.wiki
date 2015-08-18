@@ -21,7 +21,7 @@ This utility provides an easy to use interface into Digital Forensics Virtual Fi
 **listDir(dir_path, recursive=False)**
 * Directory Path: The path to the directory to list
 * Recursive: Lists the provided directory and all sub directories
-* Returns: a string listing of all files and directories in the provided directory
+* Returns: a list of all the file full paths and directory paths in the provided directory
 
 `system32_file_list = dfvfs_util.listDir("/Windows/System32/")`
 
