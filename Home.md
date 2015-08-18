@@ -1,3 +1,3 @@
 Welcome to the Evidence Fetcher (efetch) wiki! 
 
-![](http://d2ws0xxnnorfdo.cloudfront.net/meme/347984)
+![](http://cdn.meme.am/instances/400x/15720379.jpg)
