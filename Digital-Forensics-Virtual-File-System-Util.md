@@ -19,6 +19,7 @@ This utility provides an easy to use interface into Digital Forensics Virtual Fi
 
 `hosts_file = dfvfs_util.GetFile("/WINDOWS/system32/drivers/etc/hosts")`
 `hosts_file = dfvfs_util.GetFile("/windows/SYSTEM32/dRiVeRs/eTc/HOSTs", True)`
+
 **listDir(dir_path, recursive=False)**
 * Directory Path: The path to the directory to list
 * Recursive: Lists the provided directory and all sub directories
