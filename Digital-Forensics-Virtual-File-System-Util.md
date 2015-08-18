@@ -1,7 +1,7 @@
 This utility provides an easy to use interface into Digital Forensics Virtual File System (dfvfs). There is a significant learning curve required to use the current version of dfvfs. Therefore, this tool was created to provide an easy way to access the most commonly used features of dfvfs.
 
 ## Some Memes
-![](http://cdn.meme.am/instances2/500x/1428522.jpg)
+![](http://cdn.meme.am/instances2/400x/1428522.jpg)
 ![](http://cdn.meme.am/instances2/500x/1428561.jpg)
 
 ### Constructor
@@ -13,11 +13,31 @@ DfvfsUtil(source)
 
 ### Methods
 
-getFile()
-listDir
-fileExists
-dirExists
-findDir
-findFile
+getFile(full_path)
+* Full Path: Full path to the file to get
+* Returns: a file-like object (instance of file_io.FileIO) or None if not found
 
+listDir(dir_path, recursive=False)
+* Directory Path: The path to the directory to list
+* Recursive: Lists the provided directory and all sub directories
+* Returns: a string listing of all files and directories in the provided directory
 
+fileExists(full_path)
+* Full Path: Full path to the file to check
+* Returns: True if found False if not found 
+
+dirExists(dir_path)
+* Directory Path: The path to the directory to check
+* Returns: True if found False if not found
+
+searchForFiles(file_name, dir_path='/', recursive=True)
+* File Name: Name of the file to search for
+* Directory Path: Directory to search
+* Recursive: If true, searches Directory Path and all sub directories
+* Returns: List of full path's to matching files or None for no matches
+
+searchForDirs(dir_name, path='/', recursive=True)
+* Directory Name: Name of the directory to search for
+* Directory Path: Directory to search
+* Recursive: If true, searches Directory Path and all sub directories
+* Returns: List of path's to matching directories or None for no matches
