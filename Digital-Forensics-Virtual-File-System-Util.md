@@ -17,6 +17,7 @@ This utility provides an easy to use interface into Digital Forensics Virtual Fi
 * Returns: a file-like object (instance of file_io.FileIO) or None if not found
 
 `hosts_file = dfvfs_util.GetFile("/WINDOWS/system32/drivers/etc/hosts")`
+
 `hosts_file = dfvfs_util.GetFile("/windows/SYSTEM32/dRiVeRs/eTc/HOSTs", True)`
 
 **ListDir(dir_path, recursive=False)**
