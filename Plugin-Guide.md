@@ -2,6 +2,10 @@
 
 Efetch uses Yet Another Plugin SYstem (YAPSY). Each plugin consists of at least two files; a python file and a YAPSY file. Plugins can be accessed by using the URL "http://[address]:[port]/plugin/[plugin name]/p/[path]/[to]/[file].[extension] or "http://[address]:[port]/plugin/[plugin name]/i/[inode]"
 
+# Plugin Creator
+
+Efetch comes with a plugin template creator in the **misc** folder. The plugin creator will asks a series of questions (i.e. Plugin Name, Display Name, etc) and then create a basic plugin template. In most cases, the plugin template created by the plugin creator should only require the developer to create the Get method.
+
 # YAPSY Plugin File
 
 The YAPSY plugin file contains information about the plugin and its creator. It should be named [PLUGIN NAME].yapsy-plugin. The format is shown below.
