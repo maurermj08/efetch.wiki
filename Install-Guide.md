@@ -4,7 +4,7 @@ Efetch requires **pytsk3**, which can be found here
 
 https://pypi.python.org/pypi/pytsk3
 
-It is recommended to also use Python PIP
+It is recommended to also use Python **PIP**
 
 # Install
 
