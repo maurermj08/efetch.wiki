@@ -3,11 +3,11 @@
 Currently Efetch does not follow proper RESTful design. However, it will be compliant before it is moved from Alpha to Beta.
 
 Below is a list of the current resources:
-*`/image/` - Image is used to manage, needs updated for RESTful compliance (Needs to support GET, POST, and DELETE)
-*`/plugin/` - Gets the results of running a plugin on a specific file or set of files (Supports GET only)
-*`/analyze/` - Gets an interface to navigate files and view plugins of a specific image (Supports GET only)
-*`/thumbnail/` - Gets the thumbnail of the specific file (Supports GET only)
-*`/directory/` - Gets the directory view of a path or file's parent directory (Supports GET only)
+* `/image/` - Image is used to manage, needs updated for RESTful compliance (Needs to support GET, POST, and DELETE)
+* `/plugin/` - Gets the results of running a plugin on a specific file or set of files (Supports GET only)
+* `/analyze/` - Gets an interface to navigate files and view plugins of a specific image (Supports GET only)
+* `/thumbnail/` - Gets the thumbnail of the specific file (Supports GET only)
+* `/directory/` - Gets the directory view of a path or file's parent directory (Supports GET only)
 
 Each of these resources use the following variables:
 * **image_id** = The unique name to give the image i.e. demo_drive or joes_laptop_drive
