@@ -1,6 +1,6 @@
 Welcome to the Evidence Fetcher (Efetch) wiki! 
 
-This is where you can find all instructions and guides for using Efetch. Currently, Efetch is in Alpha. The goals before a beta release are below:
+This page is where you can find all instructions and guides for using Efetch. Currently, Efetch is in Alpha. The goals before a beta release are below:
 
 * Plugin standardization/schema
 * File drivers (Sleuth and DFVfs)
