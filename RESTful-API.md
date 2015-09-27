@@ -10,12 +10,12 @@ Below is a list of the current resources:
 *`/directory/` - Gets the directory view of a path or file's parent directory (Supports GET only)
 
 Each of these resources use the following variables:
-* <image_id> = The unique name to give the image i.e. demo_drive or joes_laptop_drive
-* <plugin_name> = The unique lowercase name of a plugin
-* <offset> = The offset in Bytes to the beginning of a partition on the image
-* <type> = The type of file reference, either a 'p' or 'i'. __P__ stands for path and __I__ stands for inode.
-* <fullpath> = The full path to the file using forward slashes __/__, i.e. /Windows/System32/drivers/etc/hosts
-* <inode> = The metadata-address of the file, either short or long format are accepted.
+* **image_id** = The unique name to give the image i.e. demo_drive or joes_laptop_drive
+* **plugin_name** = The unique lowercase name of a plugin
+* **offset** = The offset in Bytes to the beginning of a partition on the image
+* **type** = The type of file reference, either a 'p' or 'i'. __P__ stands for path and __I__ stands for inode.
+* **fullpath** = The full path to the file using forward slashes __/__, i.e. /Windows/System32/drivers/etc/hosts
+* **inode** = The metadata-address of the file, either short or long format are accepted.
 
 ## Image
 
