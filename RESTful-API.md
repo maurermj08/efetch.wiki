@@ -20,22 +20,30 @@ Each of these resources use the following variables:
 ## Image
 
 Image needs quite a bit of work currently it supports the following format, but this will change.
-**/image/remove/<image_id>**
+
+`/image/remove/<image_id>`
 
 ## Plugin
 
 Plugin gets the results of a plugin against a specific file or set of files. There is no guarantee that the plugin will work on the provided file(s).
-/plugin/<name>/<image_id>/<offset>/<type[p or i]>/<fullpath or inode>
+
+`/plugin/<name>/<image_id>/<offset>/<type[p or i]>/<fullpath or inode>`
 
 ## Analyze
 
 Analyze is just a GUI for viewing and testing Efetch. Eventually this method will be either a separate tool or just a test file.
 
+`/analyze/<image_id>/<offset>/<type[p or i]>/<fullpath or inode>`
+
 ## Directory
 
 Directory is a special plugin that is built into Efetch core that allows for file navigation. This method will be eventually added as a plugin.
 
+`/directory/<image_id>/<offset>/<type[p or i]>/<fullpath or inode>`
+
 ## Thumbnail
 
 Thumbnail is a special plugin that is built into Efetch core that allows for the creation of thumbnail images of image files. This method maybe added as a plugin.
+
+`/thumnail/<image_id>/<offset>/<type[p or i]>/<fullpath or inode>`
 
