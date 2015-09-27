@@ -21,7 +21,7 @@ Each of these resources use the following variables:
 
 Image needs quite a bit of work currently it supports the following format, but this will change.
 
-`/image/remove/<image_id>`
+`/image/add/<image_id>`
 
 ## Plugin
 
