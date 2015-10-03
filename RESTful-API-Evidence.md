@@ -12,7 +12,7 @@
 
   `GET`
 
-  `POST`
+  `POST` - unique name, offset [default = 0], path or evidence item, driver
 
   `DELETE`
 
