@@ -1,16 +1,19 @@
 **Evidence**
 ----
-  <_Additional information about your API call. Try to use verbs that match both request type (fetching vs modifying) and plurality (one vs multiple)._>
+  The evidence API provides the ability to create, read, and delete all root evidence and sub evidence.
 
 * **URL**
 
-  /efetch/evidence/:evidence item
-
-  /efetch/evidence/p|i|r|c/:name/:offset/:path|:inode
+  /efetch/evidence/:evidence
 
 * **Method:**
 
   `GET`
+
+  `POST`
+
+  `DELETE`
+
 * **Success Response:**
   
   * **Code:** 200 <br />
