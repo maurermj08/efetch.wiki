@@ -6,7 +6,15 @@ https://pypi.python.org/pypi/pytsk3
 
 It is recommended to also use Python **PIP**
 
-# Install
+# Alpha Note
+
+Efetch is currently being developed using Ubuntu 14.04 and is only being tested on Ubuntu 12.04 or newer until it is out of alpha.
+
+# Install Ubuntu 12.04+
+
+Install Pytsk3 using the provided script in the root of Efetch.
+
+`sudo ./install_pytsk3.sh`
 
 Efetch can be installed using the provided requirements.txt by using the following command
 
