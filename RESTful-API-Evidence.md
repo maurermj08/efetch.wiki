@@ -6,6 +6,8 @@
 
   /efetch/evidence/:name
 
+ /efetch/evidence/:name/:subname/:subname...
+
 * **Method:**
 
   `GET`
