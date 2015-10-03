@@ -9,7 +9,7 @@ Below is a list of the current resources:
 * `/thumbnail/` - Gets the thumbnail of the specific file (Supports GET only)
 * `/directory/` - Gets the directory view of a path or file's parent directory (Supports GET only)
 
-![](http://imgur.com/gallery/3POtveC)
+![](http://i.imgur.com/3POtveC.jpg)
 
 Each of these resources use the following variables:
 * **image_id** = The unique name to give the image i.e. demo_drive or joes_laptop_drive
