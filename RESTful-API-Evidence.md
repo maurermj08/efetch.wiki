@@ -4,7 +4,7 @@
 
 * **URL**
 
-  /efetch/evidence/:evidence
+  /efetch/evidence/:name
 
 * **Method:**
 
