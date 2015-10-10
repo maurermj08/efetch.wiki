@@ -10,5 +10,5 @@ The cases database contains a list of cases. Each case has an unique name and a 
 
 Evidence is broken into three categories. 
 * **Evidence item** is the name given to all evidence. These items are generally in the form of files and folders.
-* **Root evidence** is an **evidence item** that is not part of any other evidence. For instance, a raw image of a system. 
-* **Partitionable evidence** is an **evidence item** that can contain other evidence. For example, a partition within an image file or a zip file.
+* **Root evidence item** is an **evidence item** that is not part of any other evidence. For instance, a raw image of a system. 
+* **Partitionable evidence item** is an **evidence item** that can contain other evidence. For example, a partition within an image file or a zip file.
