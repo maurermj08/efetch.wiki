@@ -11,6 +11,11 @@ This utility provides an easy to use interface into Digital Forensics Virtual Fi
 
 ### Methods
 
+**Icat(full_path, output_path, ignore_case=False)**
+* Full Path: Full path to the evidence file to write to disk
+* Output Path: The path where it will write to file
+* Ignore Case: If true the full path to the evidence is not case sensitive
+
 **GetFile(full_path, ignore_case=False)**
 * Full Path: Full path to the file to get
 * Ignore Case: If true the search is not case sensitive
