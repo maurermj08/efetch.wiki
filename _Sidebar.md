@@ -14,12 +14,12 @@
 
 * **[Cases (TODO)](https://github.com/maurermj08/efetch/wiki/RESTful-API-Cases)**
 
-* **[Drivers (TODO)](https://github.com/maurermj08/efetch/wiki/RESTful-API-Drivers)**
+* **[Drivers](https://github.com/maurermj08/efetch/wiki/RESTful-API-Drivers)**
 
 **[Utils](https://github.com/maurermj08/efetch/wiki/RESTful-API)**
 
 * **[Dfvfs](https://github.com/maurermj08/efetch/wiki/Utils-Dfvfs)**
 
-* **[Helper(TODO)](https://github.com/maurermj08/efetch/wiki/Utils-Helper)**
+* **[Helper (TODO)](https://github.com/maurermj08/efetch/wiki/Utils-Helper)**
 
 **[Database](https://github.com/maurermj08/efetch/wiki/Database)**
