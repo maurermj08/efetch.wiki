@@ -43,7 +43,8 @@ def book_resource(isbn):
 	else:
 		# default
 		response.content_type=MIME_TEXT
-		return txt_repr(book)```
+		return txt_repr(book)
+```
 Reference: http://www.opikanoba.org/python/repr-bottle
 
 ## Image
