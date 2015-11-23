@@ -1,10 +1,10 @@
 # Database
 
-Efetch uses [PyDbLite](http://pydblite.readthedocs.org/en/latest/) for its database. Due to the design of PyDbLite, Efetch contains a series of databases. These databases include one case database and one database per each piece of evidence.
+Efetch uses Elastic Search (currently version 2.0) for its database.
 
-## Cases
+## Cases (TODO)
 
-The cases database contains a list of cases. Each case has an unique name and a list of associated root evidence.
+The cases index contains a list of cases. Each case has an unique name and a list of associated root evidence.
 
 ## Evidence 
 
@@ -15,7 +15,7 @@ Evidence is broken into three categories.
 
 ## Evidence Item (curr_file)
 
-**Evidence items** are stored in a database and based to plugins in the form of one or more dictionary objects. These objects contain the following keys:
+**Evidence items** are stored in at index elastic_timeline_[image_id]. These objects contain the following keys:
 * 	**id** The image id and offset of this evidence items parent evidence. Formatted as image_id + "/" + offset. This value is indexed.
 * 	**pid** The id and full path of this evidence item. Formatted as id + "/" + full_path. This value is indexed.
 * 	**iid** The id and inode or metadata address of this evidence item. Formatted as id + "/" + inode. This value is indexed.
