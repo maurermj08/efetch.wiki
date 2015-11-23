@@ -4,7 +4,7 @@
 
 **[Plugins](https://github.com/maurermj08/efetch/wiki/Available-Plugins)**
 
-**[Drivers (TODO)](https://github.com/maurermj08/efetch/wiki/Drivers)**
+**[Drivers](https://github.com/maurermj08/efetch/wiki/Drivers)**
 
 **[REST API](https://github.com/maurermj08/efetch/wiki/RESTful-API)**
 
