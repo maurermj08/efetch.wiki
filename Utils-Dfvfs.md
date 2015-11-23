@@ -1,7 +1,5 @@
 This utility provides an easy to use interface into Digital Forensics Virtual File System (dfvfs). There is a significant learning curve required to use the current version of dfvfs. Therefore, this tool was created to provide an easy way to access the most commonly used features of dfvfs.
 
-![](http://cdn.meme.am/instances2/400x/1428522.jpg)
-
 ### Constructor
 
 **DfvfsUtil(source)**
@@ -53,5 +51,3 @@ This utility provides an easy to use interface into Digital Forensics Virtual Fi
 * Directory Path: Directory to search
 * Recursive: If true, searches Directory Path and all sub directories
 * Returns: List of path's to matching directories or None for no matches
-
-![](http://cdn.meme.am/instances2/500x/1428561.jpg)
