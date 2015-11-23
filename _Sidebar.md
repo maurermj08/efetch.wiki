@@ -2,6 +2,8 @@
 
 **[Install Guide](https://github.com/maurermj08/efetch/wiki/Install-Guide)**
 
+**[Quick Start](https://github.com/maurermj08/efetch/wiki/Quick Start)**
+
 **[Plugins](https://github.com/maurermj08/efetch/wiki/Available-Plugins)**
 
 **[Drivers](https://github.com/maurermj08/efetch/wiki/Drivers)**
