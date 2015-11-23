@@ -8,14 +8,6 @@
 
 **[REST API](https://github.com/maurermj08/efetch/wiki/RESTful-API)**
 
-* **[Evidence (TODO)](https://github.com/maurermj08/efetch/wiki/RESTful-API-Evidence)**
-
-* **[Plugins (TODO)](https://github.com/maurermj08/efetch/wiki/RESTful-API-Plugins)**
-
-* **[Cases (TODO)](https://github.com/maurermj08/efetch/wiki/RESTful-API-Cases)**
-
-* **[Drivers](https://github.com/maurermj08/efetch/wiki/RESTful-API-Drivers)**
-
 **[Utils](https://github.com/maurermj08/efetch/wiki/RESTful-API)**
 
 * **[Dfvfs](https://github.com/maurermj08/efetch/wiki/Utils-Dfvfs)**
