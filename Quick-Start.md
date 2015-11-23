@@ -1,6 +1,6 @@
 # Setup
 
-Make sure Efetch and all of its dependencies are installed. Then start Elasticsearch 2.0+ and optionally Kibana 2.0+.
+Make sure Efetch and all of its dependencies are installed. Then start Elasticsearch 2.0+ and optionally Kibana 4.0+.
 
 # Running Efetch
 
