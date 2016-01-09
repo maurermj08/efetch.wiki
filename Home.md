@@ -9,6 +9,6 @@ This page is where you can find all instructions and guides for using Efetch. Cu
 * Image management
 * Image management GUI
 
-![Efetch Screen Capture](https://drive.google.com/file/d/0B9Zsu2NCSzb8c2xCRnRhQVhPNVE/view?usp=sharing)
+![Efetch Screen Capture]https://drive.google.com/open?id=0B9Zsu2NCSzb8c2xCRnRhQVhPNVE)
 
 ![](http://cdn.meme.am/instances/400x/15720379.jpg)
