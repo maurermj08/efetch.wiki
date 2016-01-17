@@ -8,7 +8,7 @@ The cases index contains a list of cases. Each case has an unique name and a lis
 
 * **name** Name of the case
 * **description** Optional description of the case
-* **root_evidence** A list of unique IDs of root evidence of a case
+* **evidence** A list of unique IDs of root evidence of a case
 
 ## Evidence 
 
