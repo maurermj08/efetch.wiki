@@ -6,12 +6,16 @@ Efetch uses Elastic Search (currently version 2.0) for its database.
 
 The cases index contains a list of cases. Each case has an unique name and a list of associated root evidence.
 
+* **name** Name of the case
+* **description** Optional description of the case
+* **root_evidence** A list of unique IDs of root evidence of a case
+
 ## Evidence 
 
 Evidence is broken into three categories. 
 * **Evidence item** is the name given to all evidence. These items are generally in the form of files and folders.
-* **Root evidence item** is an **evidence item** that is not part of any other evidence. For instance, a raw image of a system. 
 * **Partitionable evidence item** is an **evidence item** that can contain other evidence. For example, a partition within an image file or a zip file.
+* **Root evidence item** is an **evidence item** that is not part of any other evidence. For instance, a raw image of a system. Root evidence maybe partitionable.
 
 ## Evidence Item (curr_file)
 
