@@ -2,7 +2,7 @@
 
 Efetch uses Elastic Search (currently version 2.0) for its database.
 
-## Cases (TODO)
+## Cases
 
 The cases index contains a list of cases. Each case has an unique name and a list of associated root evidence.
 
@@ -20,12 +20,12 @@ Evidence is broken into three categories.
 ## Evidence Item (curr_file)
 
 **Evidence items** are stored in at index elastic_timeline_[image_id]. These objects contain the following keys:
-* 	**id** The image id and offset of this evidence items parent evidence. Formatted as image_id + "/" + offset. This value is indexed.
-* 	**pid** The id and full path of this evidence item. Formatted as id + "/" + full_path. This value is indexed.
-* 	**iid** The id and inode or metadata address of this evidence item. Formatted as id + "/" + inode. This value is indexed.
+* 	**id** The image id of this evidence items parent evidence. Formatted as image_id
+* 	**pid** The id and full path of this evidence item. Formatted as id + "/" + full_path
+* 	**iid** The id and inode or metadata address of this evidence item. Formatted as id + "/" + inode
 * 	**image_id** The unique image id of this evidence items parent evidence. This value is indexed.
-* 	**offset**  The offset of this evidence items parent evidence.
 * 	**image_path** The full path to where this evidence is cached on disk. All evidence is cached before a plugin's get method is called. To open a file using a plugin in Python simply use open(curr_file['image_path']).
+*       **evd_type** one of the three evidence types listed above Root, Partitionable, or Item
 * 	**name** The file or directory name with extension.
 * 	**path** The full path to the file or directory.
 * 	**ext** The extension of a file. Blank if a directory.
