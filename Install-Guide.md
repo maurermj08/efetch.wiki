@@ -1,3 +1,7 @@
+# Warning!
+
+Efetch is currently under going rapid and continuous changes therefore this guide may not be up to date!
+
 # Prerequisites
 
 Efetch requires **pytsk3**, which can be found here
