@@ -17,19 +17,21 @@ Evidence is broken into three categories.
 * **Partitionable evidence item** is an **evidence item** that can contain other evidence. For example, a partition within an image file or a zip file.
 * **Root evidence item** is an **evidence item** that is not part of any other evidence. For instance, a raw image of a system. Root evidence maybe partitionable.
 
-## Evidence Item (curr_file)
+## Evidence
 
-**Evidence items** are stored in at index elastic_timeline_[image_id]. These objects contain the following keys:
-* 	**id** The image id of this evidence items parent evidence. Formatted as image_id
-* 	**pid** The id and full path of this evidence item. Formatted as id + "/" + full_path
-* 	**iid** The id and inode or metadata address of this evidence item. Formatted as id + "/" + inode
+**Evidence items** are stored in at index elastic-evidence_[image_id]. These objects contain the following keys:
+*       **_index** The index for this evidence item
+*       **_id** The root and full path (same as PID) used for query evidence.
+* 	**root** The image_id and dfVFS's root path, i.e. "xp/TSK", "linux/P2/TSK", "win7/P1/VSS2/TSK"  (None for subs of root)
+* 	**pid** The root and full path of this evidence item. Formatted as root + "/" + full_path (No trailing slash)
+* 	**iid** The root and inode or metadata address of this evidence item. Formatted as id + "/" + inode (No trailing slash)
 * 	**image_id** The unique image id of this evidence items parent evidence. This value is indexed.
-* 	**image_path** The full path to where this evidence is cached on disk. All evidence is cached before a plugin's get method is called. To open a file using a plugin in Python simply use open(curr_file['image_path']).
-*       **evd_type** one of the three evidence types listed above Root, Partitionable, or Item
-* 	**name** The file or directory name with extension.
-* 	**path** The full path to the file or directory.
+* 	**image_path** The full path to where this evidence is cached on disk. All evidence is cached before a plugin's 
+get method is called. To open a file using a plugin in Python simply use open(evidence['image_path']).
+* 	**name** The file or directory name with extension. (No trailing slash)
+* 	**path** The full path to the file or directory. (No trailing slash)
 * 	**ext** The extension of a file. Blank if a directory.
-* 	**dir** The parent directory of this file or directory. This value is indexed.
+* 	**dir** The parent directory's pid + '/'. (Trailing slash, root is just '/')
 * 	**file_type** The file type of this evidence item, i.e. 'regular', 'directory', 'link'.
 * 	**inode** The inode or metadata address for this evidence item.
 * 	**mod** The last modified time for this evidence item.
