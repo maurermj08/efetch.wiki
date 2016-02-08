@@ -10,7 +10,7 @@ Below is a list of all the created and wanted plugins for Efetch.
 | Hex Dump      | Beta        | Beta         | Beta       |
 | Office        | Beta        |              |            |
 | PDF Meta      | Beta        |              |            |
-| EXE Meta      |             |              |            |
+| EXE Meta      | Beta        | Beta         | Beta       |
 | IMAGE Meta    |             |              |            |
 | Regestry      |             |              |            |
 | EVT/EVTX      |             |              |            |
@@ -20,11 +20,11 @@ Below is a list of all the created and wanted plugins for Efetch.
 | ZIP           |             |              |            |
 | TAR           |             |              |            |
 | GZ            |             |              |            |
-| Video Files   |             |              |            |
+| Video Files   | Beta        |              |            |
 | Audio Files   |             |              |            |
 | Database      |             |              |            |
 | VMDK          |             |              |            |
 | VDI           |             |              |            |
-| Plaso (logs)  |             |              |            |
+| Plaso (logs)  | Beta        | Beta         | Beta       |
 | Prefetch      |             |              |            |
 | Web Files     |             |              |            |
