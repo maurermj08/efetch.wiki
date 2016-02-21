@@ -12,18 +12,24 @@ The default settings bind Efetch to **localhost** and port **8080**.
 
 # Parsing an Image
 
-For a single partitioned image use one of the following URLs (changing the path and offset as needed):
+##Plaso/Log2timeline
 
-`http://localhost:8080/plugins/fa_loader/fa_dfvfs/?image_id=myimage&offset=0&path=/path/to/my/raw_or_eo1/file.E01`
+Export using Plaso/Log2timeline. This method will be preferred. [Requires manually adding Efetch output module]:
 
-`http://localhost:8080/plugins/fa_loader/fa_tsk/?image_id=myimage&offset=0&path=/media/to/my/raw/file/file.001`
+psort.py -o efetch some_plaso_file.plaso 
 
-The time to run that plugin will depend on your evidence size and disk speed.
+##AddEvidence.py
+
+Use the addevidence.py file found in the misc folder of Efetch.
 
 # Analyze
 
-Next, navigate to the following URL to begin a basic analysis:
+After adding the evidence you need complete the following steps be begin analysis.
 
-`http://localhost:8080/plugins/fa_analyze/myimage/0/`
+1. Next, navigate to the following URL to begin a basic analysis:
+`http://localhost:8080`
+2. Create a case
+3. Open the case
+4. Select add existing evidence
 
 
