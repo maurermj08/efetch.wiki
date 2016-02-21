@@ -1,11 +1,15 @@
 Welcome to the Evidence Fetcher (Efetch) wiki! 
 
-This page is where you can find all instructions and guides for using Efetch. Currently, Efetch is in Alpha. The goals before a beta release are below:
+This page is where the latest information will be posted for Efetch!
 
-* Plugin standardization/schema
+Efetch is still in Alpha and there is a significant amount of work being done to get it ready for a Beta release. The current goal is to get an easily setup Alpha by May 2016. The following features will need to be finished before this release:
+
 * Better file cache support
-* Stable branch
+* Bookmarking
+* Search Plugin
 * Install Guide
+* Install Script
 * User Guide
+
 
 ![](http://cdn.meme.am/instances/400x/15720379.jpg)
