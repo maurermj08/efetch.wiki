@@ -6,6 +6,8 @@ This guide is current as of 03/15/2016!
 
 The current version of Plaso does not support Efetch, so the script below makes some changes to Plaso. Therefore it is recommended to only install Efetch on a test system for now.
 
+Also Efetch was built and tested using Chrome. There are some minor bugs when running in Firefox.
+
 # Prerequisites
 
 Currently Efetch is only supported on Ubuntu 14.04 (Including the SIFT Workstation though I have seen issues with having both Efetch and Timesketch installed but those should be fixed by next release)
