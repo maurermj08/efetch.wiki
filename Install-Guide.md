@@ -4,7 +4,7 @@ This guide is current as of 03/15/2016!
 
 # Warning!!!
 
-The current version of Plaso does not support Efetch, so this install guide makes some changes to Plaso. Therefore it is recommended to only install Efetch on a test system for now.
+The current version of Plaso does not support Efetch, so the script below makes some changes to Plaso. Therefore it is recommended to only install Efetch on a test system for now.
 
 # Prerequisites
 
