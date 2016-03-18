@@ -30,7 +30,7 @@ To start Efetch run
 python efetch.py 
 ```
 
-You can now add evidence to Efetch using plaso! YAY!
+Add evidence
 ```bash
 log2timeline.py ~/test.plaso ~/EfetchTestCase.E01 --single_process
 psort.py -o efetch test.plaso
