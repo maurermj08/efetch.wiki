@@ -23,7 +23,7 @@ Evidence is broken into three categories.
 *       **_index** The index for this evidence item
 *       **_id** The root and full path (same as PID) used for query evidence.
 * 	**root** The image_id and dfVFS's root path, i.e. "xp/TSK", "linux/P2/TSK", "win7/P1/VSS2/TSK"  (None for subs of root)
-* 	**pid** [Depreciated] The root and full path of this evidence item. Formatted as root + "/" + full_path (No trailing slash)
+* 	**pid** The root and full path of this evidence item. Formatted as root + "/" + full_path (No trailing slash)
 * 	**iid** The root and inode or metadata address of this evidence item. Formatted as id + "/" + inode (No trailing slash)
 * 	**image_id** The unique image id of this evidence items parent evidence. This value is indexed.
 * 	**image_path** The full path to where this evidence is cached on disk. All evidence is cached before a plugin's 
