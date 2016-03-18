@@ -2,7 +2,7 @@
 
 This guide is for 0.2.0 Alpha, the first public "stable" branch of Efetch! Feel free to post any issues you find in this branch! 
 
-# Warning!!!
+### Warning!!!
 
 The current version of Plaso does not support Efetch, so the script below makes some changes to Plaso. Therefore it is recommended to only install Efetch on a test system for now.
 
