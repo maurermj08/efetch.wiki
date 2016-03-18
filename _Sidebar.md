@@ -10,7 +10,7 @@
 
 **[REST API](https://github.com/maurermj08/efetch/wiki/RESTful-API)**
 
-**[Utils](https://github.com/maurermj08/efetch/wiki/Utils)**
+**[Developers (TODO)](https://github.com/maurermj08/efetch/wiki/Developers)**
 
 * **[Dfvfs](https://github.com/maurermj08/efetch/wiki/Utils-Dfvfs)**
 
