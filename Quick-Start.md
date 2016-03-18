@@ -25,7 +25,7 @@ Create a plaso file using Log2timeline:
 log2timeline.py test.plaso EfetchTestCase.EO1
 ```
 
-If you would like this test image you download it [here](https://drive.google.com/file/d/0B9Zsu2NCSzb8V2hfLWdYTTZiYjA/view?usp=sharing).
+I created a dog themed test image [here](https://drive.google.com/file/d/0B9Zsu2NCSzb8V2hfLWdYTTZiYjA/view?usp=sharing) that can be used with Efetch.
 
 Add evidence using Plaso/Log2timeline:
 
