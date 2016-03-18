@@ -45,10 +45,12 @@ http://localhost:8080/plugins/fa_header/fa_menu/fa_casetree/fa_dirtree/fa_filebr
 ###Filtered Timeline: 
 
 http://localhost:8080/plugins/fa_header/fa_casetree/fa_filter/fa_tree/fa_timeline/fa_analyze/?case=test
+![filtered_timeline](https://cloud.githubusercontent.com/assets/13810976/13866712/aa8d9f7a-ec8e-11e5-88df-296d6bdcc579.PNG)
 
 ###Modern Search: 
 
 http://localhost:8080/plugins/fa_header/fa_casetree/fa_search/fa_dirbrowser/fa_filetree/fa_analyze/?case=test
+![modernsearch](https://cloud.githubusercontent.com/assets/13810976/13866711/a8783308-ec8e-11e5-9349-2be913ac66f0.PNG)
 
 ###Dual Monitor:
 
