@@ -28,4 +28,6 @@ To start Efetch run
 python efetch.py 
 ```
 
-The installation is successfuly if you can navigate to localhost:8080 and see the case management page. Now you can continue on to the **[Quick Start](https://github.com/maurermj08/efetch/wiki/Quick Start)** guide! 
+The installation is successfuly if you can navigate to localhost:8080 and see the case management page (image below). Now you can continue on to the **[Quick Start](https://github.com/maurermj08/efetch/wiki/Quick Start)** guide! 
+
+![case_management](https://cloud.githubusercontent.com/assets/13810976/13866678/68be9cd4-ec8e-11e5-91a3-dfa7338ba97b.PNG)
