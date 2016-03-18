@@ -6,7 +6,9 @@ Please follow the install guide **[Install Guide](https://github.com/maurermj08/
 
 The easiest way to run Efetch is to use the default settings.
 
-`sudo python efetch.py`
+```bash
+sudo python efetch.py
+```
 
 The default settings bind Efetch to **localhost** and port **8080**. If you navitage to http://localhost:8080 you should see the case management page. Before you can start using Efetch you must add a case and then add evidence.
 
@@ -19,13 +21,17 @@ The default settings bind Efetch to **localhost** and port **8080**. If you navi
 
 Create a plaso file using Log2timeline:
 
+```bash
 log2timeline.py test.plaso EfetchTestCase.EO1
+```
 
 If you would like this test image you download it [here](https://drive.google.com/file/d/0B9Zsu2NCSzb8V2hfLWdYTTZiYjA/view?usp=sharing).
 
 Add evidence using Plaso/Log2timeline:
 
+```bash
 psort.py -o efetch test.plaso
+```
 
 You will be prompted for an image name.
 
