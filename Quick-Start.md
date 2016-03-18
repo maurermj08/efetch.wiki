@@ -1,6 +1,6 @@
-# Setup
+# Install
 
-Make sure Efetch and all of its dependencies are installed. Then start Elasticsearch 2.0+ and optionally Kibana 4.0+.
+Please follow the install guide **[Install Guide](https://github.com/maurermj08/efetch/wiki/Install-Guide)**.
 
 # Running Efetch
 
@@ -18,10 +18,6 @@ Export using Plaso/Log2timeline. This method will be preferred. [Requires manual
 
 psort.py -o efetch some_plaso_file.plaso 
 
-##AddEvidence.py
-
-Use the addevidence.py file found in the misc folder of Efetch.
-
 # Analyze
 
 After adding the evidence you need complete the following steps be begin analysis.
@@ -30,6 +26,6 @@ After adding the evidence you need complete the following steps be begin analysi
 `http://localhost:8080`
 2. Create a case
 3. Open the case
-4. Select add existing evidence
+4. Select add existing evidence (All evidence added using psort.py should appear here!)
 
 
