@@ -28,8 +28,4 @@ To start Efetch run
 python efetch.py 
 ```
 
-Add evidence
-```bash
-log2timeline.py ~/test.plaso ~/EfetchTestCase.E01 --single_process
-psort.py -o efetch test.plaso
-```
+The installation is successfuly if you can navigate to localhost:8080 and see the case management page. Now you can continue on to the **[Quick Start](https://github.com/maurermj08/efetch/wiki/Quick Start)** guide! 
