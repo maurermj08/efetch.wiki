@@ -34,19 +34,19 @@ After adding the evidence you need complete the following steps be begin analysi
 
 Once you have started Efetch, one of the most useful features is the ease of customizing the interface. Below are some example URLs. Please checkout the **[Plugins](https://github.com/maurermj08/efetch/wiki/Available-Plugins)** page for all the different options (Please change "test" to your current case).
 
-Classic (Default): 
+###Classic (Default): 
 
 http://localhost:8080/plugins/fa_header/fa_menu/fa_casetree/fa_dirtree/fa_filebrowser/fa_analyze/?case=test
 
-Filtered Timeline: 
+###Filtered Timeline: 
 
 http://localhost:8080/plugins/fa_header/fa_casetree/fa_filter/fa_tree/fa_timeline/fa_analyze/?case=test
 
-Modern Search: 
+###Modern Search: 
 
 http://localhost:8080/plugins/fa_header/fa_casetree/fa_search/fa_dirbrowser/fa_filetree/fa_analyze/?case=test
 
-Dual Monitor:
+###Dual Monitor:
 
 http://localhost:8080/plugins/fa_header/fa_casetree/fa_tree/fa_listener/fa_analyze/?case=test 
 http://localhost:8080/plugins/fa_casetree/fa_listener/fa_timeline/?case=test
