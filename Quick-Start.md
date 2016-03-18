@@ -17,9 +17,17 @@ The default settings bind Efetch to **localhost** and port **8080**. If you navi
 
 ##Plaso/Log2timeline
 
+Create a plaso file using Log2timeline:
+
+log2timeline.py test.plaso EfetchTestCase.EO1
+
+If you would like this test image you download it [here](https://drive.google.com/file/d/0B9Zsu2NCSzb8V2hfLWdYTTZiYjA/view?usp=sharing).
+
 Add evidence using Plaso/Log2timeline:
 
-psort.py -o efetch some_plaso_file.plaso
+psort.py -o efetch test.plaso
+
+You will be prompted for an image name.
 
 Please note that you must create a new .plaso file after installing Efetch, for Efetch requires a change to the file_stat plugin to work! This will be fixed in the next release of Plaso! 
 
