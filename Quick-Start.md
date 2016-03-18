@@ -10,6 +10,9 @@ The easiest way to run Efetch is to use the default settings.
 
 The default settings bind Efetch to **localhost** and port **8080**. If you navitage to http://localhost:8080 you should see the case management page. Before you can start using Efetch you must add a case and then add evidence.
 
+![case_management](https://cloud.githubusercontent.com/assets/13810976/13866678/68be9cd4-ec8e-11e5-91a3-dfa7338ba97b.PNG)
+
+
 # Parsing an Image
 
 ##Plaso/Log2timeline
@@ -37,6 +40,7 @@ Once you have started Efetch, one of the most useful features is the ease of cus
 ###Classic (Default): 
 
 http://localhost:8080/plugins/fa_header/fa_menu/fa_casetree/fa_dirtree/fa_filebrowser/fa_analyze/?case=test
+![classic](https://cloud.githubusercontent.com/assets/13810976/13866681/68c3a4cc-ec8e-11e5-9ef6-a7778c7240c7.PNG)
 
 ###Filtered Timeline: 
 
@@ -51,4 +55,5 @@ http://localhost:8080/plugins/fa_header/fa_casetree/fa_search/fa_dirbrowser/fa_f
 http://localhost:8080/plugins/fa_header/fa_casetree/fa_tree/fa_listener/fa_analyze/?case=test 
 http://localhost:8080/plugins/fa_casetree/fa_listener/fa_timeline/?case=test
 
+![dual_monitor](https://cloud.githubusercontent.com/assets/13810976/13866679/68c19420-ec8e-11e5-9986-007576270f49.PNG)
 
