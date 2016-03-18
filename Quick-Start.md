@@ -14,9 +14,11 @@ The default settings bind Efetch to **localhost** and port **8080**.
 
 ##Plaso/Log2timeline
 
-Export using Plaso/Log2timeline. This method will be preferred. [Requires manually adding Efetch output module]:
+Add evidence using Plaso/Log2timeline:
 
-psort.py -o efetch some_plaso_file.plaso 
+psort.py -o efetch some_plaso_file.plaso
+
+Please note that you must create a new .plaso file after installing Efetch, for Efetch requires a change to the file_stat plugin to work! This will be fixed in the next release of Plaso! 
 
 # Analyze
 
