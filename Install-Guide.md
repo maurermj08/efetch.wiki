@@ -16,6 +16,8 @@ Currently Efetch is only supported on Ubuntu 14.04 (Including the SIFT)
 
 You can install Efetch by entering in the following commands. This script assumes that Plaso is installed in the default location '/usr/lib/python2.7/dist-packages/plaso'
 
+# Install
+
 ```bash
 #Install Efetch
 wget https://github.com/maurermj08/efetch/archive/0.2.0-alpha.zip
