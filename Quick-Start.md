@@ -8,7 +8,7 @@ The easiest way to run Efetch is to use the default settings.
 
 `sudo python efetch.py`
 
-The default settings bind Efetch to **localhost** and port **8080**. 
+The default settings bind Efetch to **localhost** and port **8080**. If you navitage to http://localhost:8080 you should see the case management page. Before you can start using Efetch you must add a case and then add evidence.
 
 # Parsing an Image
 
