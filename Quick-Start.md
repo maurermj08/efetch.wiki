@@ -44,7 +44,6 @@ Modern Search:
 http://localhost:8080/plugins/fa_header/fa_casetree/fa_search/fa_dirbrowser/fa_filetree/fa_analyze/?case=test
 
 Dual Monitor:
-
 http://localhost:8080/plugins/fa_header/fa_casetree/fa_tree/fa_listener/fa_analyze/?case=test 
 http://localhost:8080/plugins/fa_casetree/fa_listener/fa_timeline/?case=test
 
