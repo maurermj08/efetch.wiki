@@ -4,6 +4,8 @@ The developers of Efetch believe it is very important that plugins are easy to c
 
 Despite Efetch being in an Alpha state, the plugins are quite stable! Therefore build on!
 
+![testcase](https://cloud.githubusercontent.com/assets/13810976/13896486/2944d0f2-ed63-11e5-8d5c-4804ea2750cb.PNG)
+
 # Designing a Plugin
 
 The first step in creating a plugin is knowing what plugin you want to create. The majority of plugins created will be child plugins that target a specific type of file, i.e. executables, office documents, images etc. The easiest plugins to create are ones that already have a Python library. If you decided to create a plugin that does not already have a library it would be best to create a generic Python library first and then use it to make the plugin. It is best to create a plugin that simply prints the results as strings in an <xmp> wrapper. Then you can go back and clean it up with some java-script. If you would like to create a parent plugin, than it is highly recommended to have a decent amount of knowledge about java-script. 
