@@ -46,6 +46,8 @@ There are 6 functions in an Efetch plugin.
 
 ###Example fa_pdfinfo.py
 
+This plugin was created using the create plugin script and about 5 lines of python.
+
 ```Python
 """
 Prints the metadata of a PDF file
