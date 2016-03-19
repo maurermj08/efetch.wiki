@@ -2,7 +2,7 @@
 
 The majority of Efetch's functionality comes from plugins. There are three primary types of plugins. Hidden plugins that do a lot of work behind the scenes. Parent plugins that generally allow for displaying, filtering, searching, and browsing evidence. Finally, child plugins focus on displaying or analyzing an individual evidence item (i.e. a file, link, or folder). 
 
-Plugins are strung together in the URL directory allowing for easy modification of the user interface. Generally helpful parent plugins like filter, search, case tree, and menu are first. Then they are followed by one or more browsing plugins like a tree, browser, list, or timeline. The last plugin is then normally the 'fa_analyze' plugin for it shows all compatible child plugins.
+Plugins are strung together in the URL directory allowing for easy modification of the user interface. Generally helpful parent plugins like filter, search, case tree, and menu are first. Then they are followed by one or more browsing parent plugins like a tree, browser, list, or timeline. The last plugin is then normally the child plugin 'fa_analyze' for it shows all compatible child plugins.
 
 #Plugin List (0.2.0 Alpha)
 
