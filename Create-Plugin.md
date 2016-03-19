@@ -36,7 +36,7 @@ There are 6 functions in an Efetch plugin.
 
 **activate**: This function is required and should not be changed.
 
-**deactivate**: This function is require and should not be changed.
+**deactivate**: This function is required and should not be changed.
 
 **check**: This function is the second most important. It should return a simple Boolean value of if the given evidence is supported by your plugin. For more information on the Evidence variable see **[Database](https://github.com/maurermj08/efetch/wiki/Database)**.
 
