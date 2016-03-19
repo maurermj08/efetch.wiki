@@ -4,7 +4,7 @@ The developers of Efetch believe it is very important that plugins are easy to c
 
 Despite Efetch being in an Alpha state, the plugins are quite stable! Therefore build on!
 
-![testcase](https://cloud.githubusercontent.com/assets/13810976/13896486/2944d0f2-ed63-11e5-8d5c-4804ea2750cb.PNG)
+![keep_calm_build_plugins](https://cloud.githubusercontent.com/assets/13810976/13896485/250e39c4-ed63-11e5-80a2-a63f6fda8ade.jpg)
 
 # Designing a Plugin
 
