@@ -6,26 +6,26 @@ A parent plugin accepts one or more child plugins. I.E. In the case of '/fa_tree
 
 | Plugin             | Name           | Description                            | Split           | Notes              |
 | ------------------ |:--------------:|:--------------------------------------:|:---------------:|:------------------:|
+|  fa_casetree       | Evidence       |  Displays all evidence in a case       | Vertical        | Requires ?case=    |
+|  fa_menu           | Menu Bar       |  Simple menu bar                       | Horizontal      | Requires ?case=    |
+|  fa_tree           | Tree           |  Lazy loading browser tree             | Vertical        | Ignores dir filters|
+|  fa_dirtree        | Dir. Tree      |  Lazy loading directory only tree      | Vertical        | Ignores filter     |
+|  fa_filetree       | File Tree      |  Lazy loading file browser tree        | Vertical        | Really just a list |
 |  fa_browser        | Browser        |  Simple File Browser                   | Horizontal      | No child required  |
 |  fa_dirbrowser     | Dir. Browser   |  Simple Directory Browser              | Horizontal      | No child required  |
 |  fa_filebrowser    | File Browser   |  Simple File Browser                   | Horizontal      | No child required  |
+|  fa_list           | List           |  Displays files & folders in a list    | Horizontal      | No child required  |
+|  fa_dirlist        | Dir. List      |  Displays folders using a list view    | Horizontal      | No child required  | 
+|  fa_filelist       | File List      |  Displays files using a list view      | Horizontal      | No child required  |
+|  fa_timelinelist   | Timeline & List|  Displays files folders & timeline     | Horizontal      | No child required  | 
+|  fa_timeline       | Log2timeline   |  Gets all Log2Timeline entries         | Horizontal      | No child required  |
 |  fa_filter         | Filter Bar     |  Adds a filter bar                     | Horizontal      |                    |
 |  fa_regsearch      | Reg. Search Bar|  Adds a regex search bar               | Horizontal      |                    |
 |  fa_search         | Search Bar     |  Adds a wildcard bar                   | Horizontal      |                    |
-|  fa_header         | Header         |  Displays Efetch header                | Horizontal      |                    |
-|  fa_listener       | Listener       |  Allows the use of plugins across tabs | None            |                    |             
-|  fa_dirlist        | Dir. List      |  Displays folders using a list view    | Horizontal      | No child required  | 
-|  fa_filelist       | File List      |  Displays files using a list view      | Horizontal      | No child required  |
-|  fa_list           | List           |  Displays files & folders in a list    | Horizontal      | No child required  |
-|  fa_timelinelist   | Timeline & List|  Displays files folders & timeline     | Horizontal      | No child required  |              
-|  fa_blank          | Blank          |  Blank iframe (use if issue loading)   | None            |                    |
+|  fa_listener       | Listener       |  Allows the use of plugins across tabs | None            |                    |   
+|  fa_header         | Header         |  Displays Efetch header                | Horizontal      |                    |          
 |  fa_loader         | Loader         |  Shows a loading gif while child loads | None            |                    |
-|  fa_menu           | Menu Bar       |  Simple menu bar                       | Horizontal      | Requires ?case=    |
-|  fa_timeline       | Log2timeline   |  Gets all Log2Timeline entries         | Horizontal      | No child required  |
-|  fa_casetree       | Evidence       |  Displays all evidence in a case       | Vertical        | Requires ?case=    |
-|  fa_dirtree        | Dir. Tree      |  Lazy loading directory only tree      | Vertical        | Ignores filter     |
-|  fa_filetree       | File Tree      |  Lazy loading file browser tree        | Vertical        | Really just a list |
-|  fa_tree           | Tree           |  Lazy loading browser tree             | Vertical        | Ignores dir filters|
+|  fa_blank          | Blank          |  Blank iframe (use if issue loading)   | None            |                    |
 
 ##Child Plugins
 
@@ -47,6 +47,8 @@ Child plugins are plugins that do not or cannot have a child associated with the
 |  fa_thumbnail | Thumbnail      |  Returns a thumbnail or icon of the file        | Image files only                    |
 |  fa_timeline  | Log2timeline   |  Gets all Log2Timeline entries                  | None                                |
 
+RegView requires the library https://github.com/williballenthin/python-registry
+
 #Plugin Wish List
 
 Below is a list of all the created and wanted plugins for Efetch. (OLD NEEDS UPDATED)
@@ -61,7 +63,7 @@ Below is a list of all the created and wanted plugins for Efetch. (OLD NEEDS UPD
 | PDF Meta      | Beta        |              |            |
 | EXE Meta      | Beta        | Beta         | Beta       |
 | IMAGE Meta    |             |              |            |
-| Regestry      |             |              |            |
+| Regestry      | Beta        |              |            |
 | EVT/EVTX      |             |              |            |
 | Clamav        |             |              |            |
 | Cuckoo        |             |              |            |
