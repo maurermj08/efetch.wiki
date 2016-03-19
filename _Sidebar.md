@@ -12,7 +12,7 @@
 
 **[Developers](https://github.com/maurermj08/efetch/wiki/Developers)**
 
-* **[Dfvfs](https://github.com/maurermj08/efetch/wiki/Utils-Dfvfs)**
+* **[dfVFS Util](https://github.com/maurermj08/efetch/wiki/Utils-Dfvfs)**
 
 * **[Helper (TODO)](https://github.com/maurermj08/efetch/wiki/Utils-Helper)**
 
