@@ -22,7 +22,7 @@ The default settings bind Efetch to **localhost** and port **8080**. If you navi
 Create a plaso file using Log2timeline:
 
 ```bash
-log2timeline.py test.plaso EfetchTestCase.EO1
+log2timeline.py test.plaso EfetchTestCase.E01
 ```
 
 I created a dog themed test image [here](https://drive.google.com/file/d/0B9Zsu2NCSzb8V2hfLWdYTTZiYjA/view?usp=sharing) that can be used with Efetch.
