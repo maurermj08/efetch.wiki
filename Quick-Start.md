@@ -45,7 +45,7 @@ After adding the evidence you need complete the following steps be begin analysi
 `http://localhost:8080`
 2. Create a case
 3. Open the case
-4. Select add existing evidence (All evidence added using psort.py should appear here!)
+4. Press the **add evidence** button (All evidence added using psort.py should appear here!)
 
 # Customizing
 
