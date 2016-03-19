@@ -12,7 +12,7 @@
 
 **[Developers](https://github.com/maurermj08/efetch/wiki/Developers)**
 
-* **[Create Plugin](https://github.com/maurermj08/efetch/wiki/Create-Plugin)**
+* **[Creating Plugins](https://github.com/maurermj08/efetch/wiki/Create-Plugin)**
 
 * **[dfVFS Util](https://github.com/maurermj08/efetch/wiki/Utils-Dfvfs)**
 
