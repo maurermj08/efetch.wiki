@@ -23,6 +23,7 @@ A parent plugin accepts one or more child plugins. I.E. In the case of '/fa_tree
 |  fa_list           | List           |  Displays files & folders in a list    | Horizontal      | No child required  |
 |  fa_dirlist        | Dir. List      |  Displays folders using a list view    | Horizontal      | No child required  | 
 |  fa_filelist       | File List      |  Displays files using a list view      | Horizontal      | No child required  |
+|  fa_entirelist     | Entire List    |  Displays files & folders from all dirs| Horizontal      | No child required  |
 |  fa_timelinelist   | Timeline & List|  Displays files folders & timeline     | Horizontal      | No child required  | 
 |  fa_timeline       | Log2timeline   |  Gets all Log2Timeline entries         | Horizontal      | No child required  |
 |  fa_filter         | Filter Bar     |  Adds a filter bar                     | Horizontal      |                    |
