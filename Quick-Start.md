@@ -15,7 +15,7 @@ The default settings bind Efetch to **localhost** and port **8080**. If you navi
 ![case_management](https://cloud.githubusercontent.com/assets/13810976/13866678/68be9cd4-ec8e-11e5-91a3-dfa7338ba97b.PNG)
 
 
-# Parsing an Image
+# Adding Evidence
 
 Here is a link to a dog themed test image [here](https://drive.google.com/file/d/0B9Zsu2NCSzb8V2hfLWdYTTZiYjA/view?usp=sharing) that can be used with Efetch.
 
@@ -36,6 +36,14 @@ psort.py -o efetch test.plaso
 You will be prompted for an image name.
 
 Please note that you must create a new .plaso file after installing Efetch, for Efetch requires a change to the file_stat plugin to work! This will be fixed in the next release of Plaso! 
+
+##Alternative Method
+
+Efetch has an **add_evidence.py** script that can be used to quickly add evidence for testing. 
+
+```bash
+python add_evidence.py -i ~/EfetchTestCase.E01 -n TestEvidence
+```
 
 # Analyze
 
