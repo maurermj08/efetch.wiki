@@ -4,7 +4,7 @@ This guide is for 0.2.0 Alpha, the first public "stable" branch of Efetch!
 
 ### Warning!!!
 
-The current version of Plaso does not support Efetch, so the script below makes some changes to Plaso. Therefore it is recommended to only install Efetch on a test system for now. Efetch has only tested on Ubuntu 14.04. Also Efetch was built and tested using Chrome. There are some minor bugs when running in Firefox.
+The current version of Plaso does not support Efetch, so the script below makes some changes to Plaso. Therefore it is recommended to only install Efetch on a test system for now. Efetch has only been tested on Ubuntu 14.04. Efetch works with Chrome and Firefox 39+.
 
 # Prerequisites
 
