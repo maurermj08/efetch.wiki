@@ -2,6 +2,7 @@
 
 Please follow the install guide **[Install Guide](https://github.com/maurermj08/efetch/wiki/Install-Guide)**.
 
+
 # Running Efetch
 
 The easiest way to run Efetch is to use the default settings.
@@ -45,6 +46,7 @@ Efetch has an **add_evidence.py** script that can be used to quickly add evidenc
 python add_evidence.py -i ~/EfetchTestCase.E01 -n TestEvidence
 ```
 
+
 # Analyze
 
 After adding the evidence you need complete the following steps be begin analysis.
@@ -54,6 +56,7 @@ After adding the evidence you need complete the following steps be begin analysi
 2. Create a case
 3. Open the case
 4. Press the **add evidence** button (All evidence added using psort.py should appear here!)
+
 
 # Customizing
 
