@@ -4,6 +4,8 @@
 
 **[Quick Start](https://github.com/maurermj08/efetch/wiki/Quick Start)**
 
+**[Troubleshooting](https://github.com/maurermj08/efetch/wiki/Troubleshooting)**
+
 **[Plugins](https://github.com/maurermj08/efetch/wiki/Available-Plugins)**
 
 **[Drivers](https://github.com/maurermj08/efetch/wiki/Drivers)**
