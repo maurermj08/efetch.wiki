@@ -49,6 +49,7 @@ Child plugins are plugins that do not or cannot have a child associated with the
 |  fa_pdfinfo   | PDF Info       |  Prints the metadata of a PDF file              | PDFs only                           |
 |  fa_pefile    | PE File        |  Displays PE info                               | PE files only (.exe .dll etc.)      |
 |  fa_preview   | Preview        |  Previews a file                                | Browser supported files (ie pdf jpg)|
+|  fa_pstview   | PST Viewer     |  Lazy loading PST (Email) viewer                | Personal Folder files (ie PST, OST) |
 |  fa_regview   | Reg View       |  Lazy loading registry viewer                   | Registry files (ie NTUSER.dat SAM)  |
 |  fa_strings   | Strings        |  Lists strings in a file                        | Files only                          |
 |  fa_thumbnail | Thumbnail      |  Returns a thumbnail or icon of the file        | Image files only                    |
