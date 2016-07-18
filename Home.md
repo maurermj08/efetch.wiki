@@ -1,3 +1,14 @@
+#WARNING
+
+Efetch is undergoing a major change (Summer 2016). A new version will be available within a few weeks of the new Plaso release. The new version will focus on being a Pathspec file viewer, rather than a complete tool. Changes include:
+* Removing the need for an Efetch output module
+* Removing any pre-processing requirements
+* Removing Elasticsearch requirements (Including all DB requirements)
+* Removing any case management
+* Removing parent plugins
+
+These changes are designed to offer a higher quality tool that is also easier to use. Expect some big things from this new release :)
+
 #Welcome to the Evidence Fetcher (Efetch) wiki! 
 
 _This page is where the latest information will be posted for Efetch!_
