@@ -16,4 +16,4 @@ _This page is where the latest information will be posted for Efetch!_
 Beta 0.3.0 is finally here! Please checkout the **[Install](https://github.com/maurermj08/efetch/wiki/Install-Guide)** and **[Quick Start](https://github.com/maurermj08/efetch/wiki/Quick Start)** guides!
 
 Evidence Fetcher (efetch) fetches evidence using a dfVFS pathspec and displays it it using one of its many plugins.
-![efetch_homepage](https://cloud.githubusercontent.com/assets/13810976/17653405/26d5ed9a-6263-11e6-9098-7b85add02106.PNG)
+![efetch_pathspec_viewer](https://cloud.githubusercontent.com/assets/13810976/17653844/60845bde-6269-11e6-9618-dbce7dca7ea3.gif)
