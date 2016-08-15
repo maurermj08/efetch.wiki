@@ -1,3 +1,7 @@
+# WARNING
+
+This guide has **NOT** been updated for 0.3.0 Beta
+
 # Plugins
 
 The developers of Efetch believe it is very important that plugins are easy to create. Efetch plugins are deployed by putting the plugin in the **plugins **directory and restarting Efetch. 
