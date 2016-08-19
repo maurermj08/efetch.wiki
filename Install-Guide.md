@@ -2,6 +2,8 @@
 
 This guide is for 0.3.0 Beta, the first Beta release of Efetch!
 
+**WARNING:** Efetch currently has no form of authentication or authorization. It is recommended to only run Efetch on localhost or to run it in a VM set to a Host Only or NAT network. Because Efetch does not filter what pathspecs it gets, it grants read access to all files read-able by the user that is currently running the process.
+
 # Prerequisites
 
 Currently Efetch is only supported on Ubuntu 14.04 (Including SIFT). Efetch works with Chrome and Firefox 39+.
