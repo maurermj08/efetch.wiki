@@ -1,6 +1,4 @@
-# Install
-
-Please follow the install guide **[Install Guide](https://github.com/maurermj08/efetch/wiki/Install-Guide)**.
+Note, this guide assumes you have already installed **efetch, see **[Install Guide](https://github.com/maurermj08/efetch/wiki/Install-Guide)**.
 
 
 # Running Efetch
@@ -14,13 +12,13 @@ efetch
 Use the *efetch --help* command to see all options:
 
 ```
-$efetch --help
-usage: efetch [-h] [-d] [-a ADDRESS] [-p PORT] [-e ELASTIC] [-c CACHE]
+usage: efetch [-h] [-d] [-v] [-a ADDRESS] [-p PORT] [-e ELASTIC] [-c CACHE]
               [-m MAXFILESIZE] [-f PLUGINSFILE]
 
 optional arguments:
   -h, --help            show this help message and exit
   -d, --debug           Displays debug messages
+  -v, --version         Prints Efetch version
   -a ADDRESS, --address ADDRESS
                         IP address for the Efetch server
   -p PORT, --port PORT  Port for the Efetch server
@@ -36,24 +34,22 @@ optional arguments:
 
 If you navigate to http://localhost:8080 you should see Efetch's homepage.
 
-![efetch_homepage](https://cloud.githubusercontent.com/assets/13810976/17653405/26d5ed9a-6263-11e6-9098-7b85add02106.PNG)
+![efetch_homepage_04beta](https://cloud.githubusercontent.com/assets/13810976/19585147/0f147f2a-9718-11e6-93e5-3838b5e838ab.PNG)
+# Browse
 
+Starting with 0.4 Beta, users can now simply browse the file system without a pathspec. Simply press the **browse** button on the home page. To navigate into evidence files including E01 images, RAW images, ZIP files, and VMDKs simply click the evidence icon or the file name.
+
+![efetch_04inception_1](https://cloud.githubusercontent.com/assets/13810976/19585127/e1bb1e08-9717-11e6-8fcf-069be4b4957c.gif)
 
 # Analyze Pathspec
 
-Efetch requires a dfVFS pathspec. The most popular tool to use dfVFS is Plaso/Log2timeline. Below is an example pathspec.
+Optionally, you can provide **efetch** a dfVFS pathspec to navigate directly to a file. This feature makes it easy to view files from the popular tool Plaso/Log2timeline. Below is an example pathspec.
 
 ```
 {"inode": 61, "type_indicator": "TSK", "__type__": "PathSpec", "location": "/Dog Photos/Small/images.jpg", "parent": {"parent": {"type_indicator": "EWF", "__type__": "PathSpec", "parent": {"type_indicator": "OS", "__type__": "PathSpec", "location": "/home/user/Downloads/EfetchTestCase.E01"}}, "__type__": "PathSpec", "start_offset": 376832, "type_indicator": "TSK_PARTITION", "location": "/p1", "part_index": 2}}
 ```
 
-To analyze Evidence from Efetch's homepage, simply put the *pathspec* into the pathspec text field.
-
-![efetch_enter_pathspec](https://cloud.githubusercontent.com/assets/13810976/17653510/afd308d4-6264-11e6-8e0c-0b75e34c7744.PNG)
-
-Pressing the analyze button opens the file using the analyze plugin.
-
-![efetch_analze_output](https://cloud.githubusercontent.com/assets/13810976/17653514/b26fd28e-6264-11e6-8bec-4b843d941113.PNG)
+To analyze Evidence from Efetch's homepage, simply put the *pathspec* into the pathspec text field and press the search icon.
 
 # Link Directly
 
