@@ -1,4 +1,4 @@
-Note, this guide assumes you have already installed **efetch, see **[Install Guide](https://github.com/maurermj08/efetch/wiki/Install-Guide)**.
+Note, this guide assumes you have already installed **efetch**, see **[Install Guide](https://github.com/maurermj08/efetch/wiki/Install-Guide)**.
 
 
 # Running Efetch
