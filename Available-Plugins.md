@@ -1,28 +1,58 @@
 #Plugins
 
-The majority of Efetch's functionality comes from plugins. Efetch 0.3.0 Beta has two types of plugins, python plugins and YAML plugins. Python plugins are generally more complex plugins. Adding a new python plugin requires restarting Efetch. The YAML plugins are quickly created plugins by editing the Efetch plugin config file. Efetch will automatically check for updates to this file.
+The majority of Efetch's functionality comes from plugins. Efetch has two types of plugins python plugins and YAML plugins. Python plugins are generally more complex plugins that may not require caching the file. Adding a new python plugin requires restarting Efetch. The YAML plugins are quickly created plugins by editing the Efetch plugin config file, /etc/efetch_plugins.yml. Efetch will automatically check for updates to this file.
 
 ##Python Plugin
 
+###Python Core Plugins
+These plugins are required for **efetch** to work properly and come with **efetch** by default.
+
 | Plugin        | Name           | Description                                     | Requirements                        |
 | ------------- |:--------------:|:-----------------------------------------------:|:-----------------------------------:|
-|  fa_analyze   | Analyze        |  Basic UI for browsing and analyzing files      | None                                |
-|  fa_download  | Download       |  Downloads a file                               | Files only                          |
-|  fa_hash      | File Hasher    |  Get the hash of a file                         | Files only                          |
+|  analyze   | Analyze        |  Basic UI for browsing and analyzing files      | None                                |
+|  download  | Download       |  Downloads a file                               | Files only                          |
+|  overview  | Overview       |  Gets an overview of the file (Does not cache)  | None                                |
+|  preview   | Preview        |  Previews a file                                | Browser supported files (ie pdf jpg)|
+|  thumbnail | Thumbnail      |  Returns a thumbnail or icon of the file        | None                  |
+
+###Python Plugins
+These plugins are all the non-experimental plugins that come with **efetch** by default.
+
+| Plugin        | Name           | Description                                     | Requirements                        |
+| ------------- |:--------------:|:-----------------------------------------------:|:-----------------------------------:|
 |  fa_hexdump   | Hex View       |  Hexdump of a file                              | Files only (Slow if over 100 MB)    |
 |  fa_office    | Adv. Preview   |  Previews an office file                        | Office or rich text files only      |
-|  fa_overview  | Overview       |  Gets an overview of the file (Does not cache)  | None                                |
 |  fa_pdfinfo   | PDF Info       |  Prints the metadata of a PDF file              | PDFs only                           |
 |  fa_pefile    | PE File        |  Displays PE info                               | PE files only (.exe .dll etc.)      |
-|  fa_preview   | Preview        |  Previews a file                                | Browser supported files (ie pdf jpg)|
 |  fa_pstview   | PST Viewer     |  Lazy loading PST (Email) viewer                | Personal Folder files (ie PST, OST) |
 |  fa_regview   | Reg View       |  Lazy loading registry viewer                   | Registry files (ie NTUSER.dat SAM)  |
 |  fa_sqlite    | SQLite Viewer  |  Lazying loading SQLite viewer                  | SQLite files (.sqlite)              |
 |  fa_strings   | Strings        |  Lists strings in a file                        | Files only                          |
-|  fa_thumbnail | Thumbnail      |  Returns a thumbnail or icon of the file        | Image files only                    |
-|  fa_timeline  | Log2timeline   |  Gets all Log2Timeline entries                  | None                                |
+|  fa_torrent   | Torrent        |  Displays torrent file meta data                | Bit-Torrent files                   |
 
-RegView requires the library https://github.com/williballenthin/python-registry
+## Elasticsearch Plugins
+These plugins require Elasticsearch and come with **efetch** by default. However, these plugins may be hidden or disabled
+
+| Plugin        | Name           | Description                                     | Requirements                        |
+| ------------- |:--------------:|:-----------------------------------------------:|:-----------------------------------:|
+|  fa_hash      | File Hasher    |  Get the hash of a file                         | Elasticsearch                      |
+|  fa_star      | Toggle Bookmark|  Toggles the bookmark of a single pathspec      | Elasticsearch                   |
+|  fa_timeline  | Log2timeline   |  Gets all Log2Timeline entries                  | Elasticsearch                   |
+
+### Experimental Python Plugins
+These plugins are all the experimental plugins that come with **efetch** by default. However, these plugins may be hidden or disabled. 
+
+| Plugin        | Name           | Description                                     | Requirements                        |
+| ------------- |:--------------:|:-----------------------------------------------:|:-----------------------------------:|
+| fa_action | Action    |  Runs one plugin on multiple files (pathspecs)           | Elasticsearch                      |
+| fa_attach | Index     |  Uses Apache Tika to index a file                        | Elasticsearch with mapping plugin  |
+| fa_exifmap | Exif Map |  Shows GPS location of image on Google Maps              | Google Maps API Key (to embed)     |
+| fa_image_ocr | Image OCR | Runs OCR on an image and displays the text      | tesseract-ocr (apt-get) pytesseract (pip)|
+
+#YAML Plugins
+YAML plugins can be found in the /etc/efetch_plugins.yml file. All these plugins require caching the file. The list below is of all the plugins the come with **efetch** by default.
+
+[TODO]
 
 #Plugin Wish List
 
@@ -37,20 +67,15 @@ Below is a list of all the created and wanted plugins for Efetch. (OLD NEEDS UPD
 | Office        | Beta        |              |            |
 | PDF Meta      | Beta        |              |            |
 | EXE Meta      | Beta        | Beta         | Beta       |
-| IMAGE Meta    |             |              |            |
+| IMAGE Meta    | Beta        |              |            |
 | Regestry      | Beta        |              |            |
 | EVT/EVTX      |             |              |            |
 | Clamav        |             |              |            |
 | Cuckoo        |             |              |            |
-| PST           | Beta        |              |            |
-| ZIP           |             |              |            |
-| TAR           |             |              |            |
-| GZ            |             |              |            |
+| PST           | Beta        |              | Beta       |
 | Video Files   | Beta        |              |            |
-| Audio Files   |             |              |            |
+| Audio Files   | Beta        |              | Beta       |
 | Database      |             |              |            |
-| VMDK          |             |              |            |
-| VDI           |             |              |            |
 | Plaso (logs)  | Beta        | Beta         | Beta       |
 | Prefetch      |             |              |            |
 | Web Files     |             |              |            |
