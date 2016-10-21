@@ -17,28 +17,6 @@ clamscan:
 
 There are quite a few options that can be given to YAML plugins, below is a more complex example of the office plugin.
 
-```
-office:
-       name: "Adv. Preview"
-       description: List the strings   # Optional
-       cache: True                     # Defaults to True, so not necessary
-       popularity: 2                   # Defaults to 5, changes list order, 0 is hidden
-       os:                             # Defaults to all, list of supported operating systems (Windows and Linux)
-           - linux
-       mimetypes:                      # Defaults to all, list of supported mimetypes
-			- application/mspowerpoint
-			- application/vnd.ms-works
-           ...
-           - text/rtf
-       extensions:                     # Defaults to all, list of supported file extensions
-           - ppt
-           - pptx
-           ...
-           - docx
-       command: "unoconv -f pdf -o '{{ file_cache_path }}.pdf' '{{ file_cache_path }}' "
-		file: "{{ file_cache_path }}.pdf"
-```
-
 # Python Plugin
 
 ## Designing a Python Plugin
