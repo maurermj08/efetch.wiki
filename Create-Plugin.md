@@ -76,6 +76,9 @@ class FaPdfinfo(IPlugin):
         self.display_name = 'PDF Info'
         self.popularity = 5
         self.cache = True
+        self.fast = False
+        self.action = False
+        self.icon = 'fa-file-pdf-o'
         IPlugin.__init__(self)
 
     def activate(self):
@@ -87,7 +90,7 @@ class FaPdfinfo(IPlugin):
         return
 
     def check(self, evidence, path_on_disk):
-        """Checks if the file is compatable with this plugin"""
+        """Checks if the file is compatible with this plugin"""
         allowed = ['application/pdf']
         return evidence['meta_type'] == 'File' and str(evidence['mimetype']).lower() in allowed
 
