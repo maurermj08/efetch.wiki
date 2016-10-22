@@ -1,18 +1,3 @@
-
-
-# YAML Plugin
-
-YAML plugins are generally used to create simple plugins that run a command line tool against and file and print the output. To add a new YAML plugin simply edit the plugin configuration file (/etc/efetch_plugins.yml). Below is a simple example of a ClamAV plugin.
-
-```
-clamscan:
-    name: Clam Scan
-    os: [ 'linux' ]
-    command: "clamscan '{{ file_cache_path }}'
-```
-
-There are quite a few options that can be given to YAML plugins, below is a more complex example of the office plugin.
-
 # Python Plugin
 
 ## Designing a Python Plugin
