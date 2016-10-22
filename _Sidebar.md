@@ -12,8 +12,8 @@
 
 **[Developers](https://github.com/maurermj08/efetch/wiki/Developers)**
 
-* **[Creating Plugins](https://github.com/maurermj08/efetch/wiki/Create-Plugin)**
+* **[Creating YAML Plugins](https://github.com/maurermj08/efetch/wiki/YAML-Plugins)**
 
-* **[YAML Plugins](https://github.com/maurermj08/efetch/wiki/YAML-Plugins)**
+* **[Creating Python Plugins](https://github.com/maurermj08/efetch/wiki/Create-Plugin)**
 
 **[Releases and Roadmaps](https://github.com/maurermj08/efetch/wiki/Releases-Roadmaps)**
