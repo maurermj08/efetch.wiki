@@ -1,19 +1,16 @@
-# Beta 0.3.0 is here!
-
-The release of Efetch 0.3.0 Beta has brought about massive changes. Instead of trying to be an all in one tool, Efetch now focuses on file analysis. The most significant changes include:
-* Support for Log2timeline out of the box
-* Removing any pre-processing requirements
-* Removing all database requirements
-* Removing any case management
-* Removing parent plugins
-
-These changes are designed to offer a higher quality tool that is also easier to use.
+# WARNING THIS PAGE IS UNDER CONSTRUCTION
 
 #Welcome to the Evidence Fetcher (Efetch) wiki! 
+Evidence Fetcher (efetch) is a web-based file explorer, viewer, and analyzer. Efetch supports viewing hundreds of file types including office, registry, PST, image, and SQLite files. **Efetch** supports navigating RAW, E01, ZIP, GZ, TAR, VMDK, VHD, QCOW, and BZ2 files all thanks to [dfVFS](https://github.com/log2timeline/dfvfs/wiki). Additionally, it supports Apple Partition Map (APM), GPT, LVM, MBR, Volume Shadow Snapshots (VSS), ext2, ext3, ext4, FAT, HFS, HFS+, HFSX, NTFT, and UFS.
 
-_This page is where the latest information will be posted for Efetch!_
+## Why should I use efetch?
 
-Beta 0.3.0 is finally here! Please checkout the **[Install](https://github.com/maurermj08/efetch/wiki/Install-Guide)** and **[Quick Start](https://github.com/maurermj08/efetch/wiki/Quick Start)** guides!
+**Efetch** is a great tool for performing quick triage on a wide range of evidence files. No need to Google how to mount a VMDK or VHD, simply navigate to the file and open it! Then from there navigate to any file you want to view inside that image! Have to run bash a command or a python script on a specific file in that evidence? Just add it to the YAML plugin file and refresh the pages!
 
-Evidence Fetcher (efetch) fetches evidence using a dfVFS pathspec and displays it it using one of its many plugins.
-![efetch_pathspec_viewer](https://cloud.githubusercontent.com/assets/13810976/17653844/60845bde-6269-11e6-9618-dbce7dca7ea3.gif)
+# Beta 0.4.0 is here!
+The newest version of **efetch** focuses on **ease of use** and **user experience**. The biggest difference is **efetch** can be used to navigate directly to an evidence file! No need to enter a **pathspec** manually. 
+
+To get started please checkout the **[Install](https://github.com/maurermj08/efetch/wiki/Install-Guide)** and **[Quick Start](https://github.com/maurermj08/efetch/wiki/Quick Start)** guides!
+
+Navigating evidence with **efetch** is very simple:
+![efetch_pathspec_viewer](https://cloud.githubusercontent.com/assets/13810976/19585127/e1bb1e08-9717-11e6-8fcf-069be4b4957c.gif)
