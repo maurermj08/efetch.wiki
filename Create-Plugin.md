@@ -2,11 +2,11 @@
 
 ## Designing a Python Plugin
 
-The first step in creating a plugin is knowing what plugin you want to create. The majority of plugins created will be child plugins that target a specific type of file, i.e. executables, office documents, images etc. The easiest plugins to create are ones that already have a Python library. If you decided to create a plugin that does not already have a library it would be best to create a generic Python library first and then use it to make the plugin. It is best to create a plugin that simply prints the results as strings in an <xmp> wrapper. Then you can go back and clean it up with some java-script. If you would like to create a parent plugin, than it is highly recommended to have a decent amount of knowledge about java-script. 
+The first step in creating a plugin is knowing what plugin you want to create. The majority of plugins created will that target a specific type of file, i.e. executables, office documents, images etc. The easiest plugins to create are ones that already have a Python library. If you decided to create a plugin that does not already have a library it would be best to create a generic Python library first and then use it to make the plugin. It is best to create a plugin that simply prints the results as strings in an ```<xmp>``` wrapper. Then you can go back and clean it up with some java-script.
 
 ## Plugin Generating Script
 
-There is a plugin generating script in the **misc **folder of Efetch. Use this command to run the script:
+There is a plugin generating script in the **misc** folder of **efetch**. Use this command to run the script:
 
 ```bash
 python create_plugin.py
