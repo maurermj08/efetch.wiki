@@ -4,6 +4,12 @@
 
 The quick install should work on Ubuntu 14.04 (Including SIFT). This script will add the SIFT and GIFT repositories and install all **efetch** dependencies.
 
+Fastest:
+```bash
+wget --quiet -O - https://git.io/vPFzY | sudo bash -s
+```
+
+Fast:
 ```bash
 #Install Efetch
 wget https://github.com/maurermj08/efetch/archive/0.4.0-beta.zip
