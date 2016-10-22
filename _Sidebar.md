@@ -15,5 +15,3 @@
 * **[Creating Plugins](https://github.com/maurermj08/efetch/wiki/Create-Plugin)**
 
 * **[YAML Plugins](https://github.com/maurermj08/efetch/wiki/YAML-Plugins)**
-
-* **[Helper](https://github.com/maurermj08/efetch/wiki/Utils-Helper)**
