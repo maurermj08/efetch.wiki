@@ -9,6 +9,8 @@ The easiest way to run Efetch is to use the default settings. By default, Efetch
 efetch
 ```
 
+**WARNING:** Efetch currently has no form of authentication or authorization. It is recommended to run Efetch on localhost or to run it in a VM set to a Host Only or NAT network. Because Efetch does not filter what pathspecs it gets, it grants read access to all files read-able by the user that is currently running the process.
+
 Use the *efetch --help* command to see all options:
 
 ```
