@@ -6,7 +6,7 @@ The quick install should work on Ubuntu 14.04 (Including SIFT). This script will
 
 Fastest:
 ```bash
-wget --quiet -O - https://git.io/vPFzY | sudo bash -s
+wget --quiet -O - https://git.io/vPFgD | sudo bash -s
 ```
 
 Fast:
