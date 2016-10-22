@@ -1,11 +1,11 @@
 # Releases
-
-* 0.4.0-Beta
-* 0.3.0-Beta
-* 0.2.0-Alpha
+| Release       | Description                                     | Install               | Quick Start            |
+| ------------- |:-----------------------------------------------:|:---------------------:|:----------------------:|
+|  0.4.0-Beta   | This release focused on ease of use and user experience |**[Install](https://github.com/maurermj08/efetch/wiki/Install-Guide)** |**[Quick Start](https://github.com/maurermj08/efetch/wiki/Quick Start)** |
+|  0.3.0-Beta   | This release removed preprocessing and database requirements |**[Install](https://github.com/maurermj08/efetch/wiki/Install-Guide-v0.3.0-Alpha)** |**[Quick Start](https://github.com/maurermj08/efetch/wiki/Quick-Start-v0.3.0-Beta)** |
+|  0.2.0-Alpha  | This release allowed for custom UIs |**[Install](https://github.com/maurermj08/efetch/wiki/Install-Guide-v0.2.0-Alpha)** |**[Quick Start](https://github.com/maurermj08/efetch/wiki/Quick-Start-v0.2.0-Alpha)** |
 
 # Roadmap
-
 * Core
  * Configuration file
  * Pip Install
