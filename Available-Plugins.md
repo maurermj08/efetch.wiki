@@ -50,12 +50,9 @@ These plugins are all the experimental plugins that come with **efetch** by defa
 | fa_image_ocr | Image OCR | Runs OCR on an image and displays the text      | tesseract-ocr (apt-get) pytesseract (pip)|
 
 #YAML Plugins
-YAML plugins can be found in the /etc/efetch_plugins.yml file. All these plugins require caching the file. The list below is of all the plugins the come with **efetch** by default.
-
-[TODO]
+YAML plugins can be found in the /etc/efetch_plugins.yml file. All these plugins require caching the file. For more information see the **[YAML Plugins Page](https://github.com/maurermj08/efetch/wiki/YAML-Plugins)**.
 
 #Plugin Wish List
-
 Below is a list of all the created and wanted plugins for Efetch. (OLD NEEDS UPDATED)
 
 | Plugin        | Linux       | Windows      | Pure Python|
