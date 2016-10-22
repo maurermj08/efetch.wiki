@@ -1,6 +1,6 @@
 #Plugins
 
-The majority of Efetch's functionality comes from plugins. Efetch has two types of plugins python plugins and YAML plugins. Python plugins are generally more complex plugins that may not require caching the file. Adding a new python plugin requires restarting Efetch. The YAML plugins are quickly created plugins by editing the Efetch plugin config file, /etc/efetch_plugins.yml. Efetch will automatically check for updates to this file.
+The majority of Efetch's functionality comes from plugins. Efetch has two types of plugins python plugins and YAML plugins. Python plugins are generally more complex plugins that may not require caching the file. Adding a new python plugin requires restarting Efetch. The YAML plugins can be created quickly by editing the Efetch plugin config file, /etc/efetch_plugins.yml. Efetch will automatically check for updates to this file.
 
 ##Python Plugin
 
