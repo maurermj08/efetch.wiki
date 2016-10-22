@@ -1,5 +1,3 @@
-# WARNING THIS PAGE IS UNDER CONSTRUCTION
-
 #Welcome to the Evidence Fetcher (Efetch) wiki! 
 Evidence Fetcher (efetch) is a web-based file explorer, viewer, and analyzer. Efetch supports viewing hundreds of file types including office, registry, PST, image, and SQLite files. **Efetch** supports navigating RAW, E01, ZIP, GZ, TAR, VMDK, VHD, QCOW, and BZ2 files all thanks to [dfVFS](https://github.com/log2timeline/dfvfs/wiki). Additionally, it supports Apple Partition Map (APM), GPT, LVM, MBR, Volume Shadow Snapshots (VSS), ext2, ext3, ext4, FAT, HFS, HFS+, HFSX, NTFT, and UFS.
 
