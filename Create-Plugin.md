@@ -1,11 +1,7 @@
 # Python Plugin
-
-## Designing a Python Plugin
-
 The first step in creating a plugin is knowing what plugin you want to create. The majority of plugins created will that target a specific type of file, i.e. executables, office documents, images etc. The easiest plugins to create are ones that already have a Python library. If you decided to create a plugin that does not already have a library it would be best to create a generic Python library first and then use it to make the plugin. It is best to create a plugin that simply prints the results as strings in an ```<xmp>``` wrapper. Then you can go back and clean it up with some java-script.
 
 ## Plugin Generating Script
-
 There is a plugin generating script in the **misc** folder of **efetch**. Use this command to run the script:
 
 ```bash
@@ -24,7 +20,6 @@ The plugin will ask a series of questions. Below is a description of each.
 Once you are done there will be a functional template for your plugin. It will consist of two files [PluginName].py and [PluginName].yapsy-plugin. It is recommended to create a folder under plugins with your plugin name, efetch/plugins/[PluginName], and to place these two files in that folder.
 
 ## Plugin Layout
-
 There are 6 functions in an Efetch plugin.
 
 **init**: This simply initializes the default variables. If you need to change the display name, popularity, if the plugin is a parent, and if this plugin requires caching do it here. 
@@ -40,7 +35,6 @@ There are 6 functions in an Efetch plugin.
 **get**: This is the most important function. It is the location for all the login in a plugin. The easiest way to use the get method is to open the file using the OS library and pass the file to another library that provides the results. The PDF info plugin is a great example a simple plugin. See below.
 
 ### Example fa_pdfinfo.py
-
 This plugin was created using the create plugin script and about 5 lines of python.
 
 ```Python
