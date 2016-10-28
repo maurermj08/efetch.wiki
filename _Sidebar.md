@@ -8,7 +8,7 @@
 
 **[Plugins](https://github.com/maurermj08/efetch/wiki/Available-Plugins)**
 
-**[Test Cases](https://github.com/maurermj08/efetch/wiki/Test-Case)**
+**[Test Cases](https://github.com/maurermj08/efetch/wiki/Test-Cases)**
 
 **[Developers](https://github.com/maurermj08/efetch/wiki/Developers)**
 
