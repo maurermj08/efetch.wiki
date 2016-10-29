@@ -28,7 +28,7 @@ Currently Efetch is only supported on Ubuntu 14.04 (Including SIFT). Efetch work
 * libjpeg
 * libtff
     
-On Ubuntu 14.04 these packages can be installed using the following command:
+On Ubuntu 14.04 these packages can be installed using the following commands:
 
 ```bash
 sudo add-apt-repository -y ppa:gift/stable
