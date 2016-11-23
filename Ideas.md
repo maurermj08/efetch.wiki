@@ -16,6 +16,7 @@
   * Limited Javascript default dependencies, including Jquery-min, Easyui-min, and fancytree??
   * Themes, dark and light
     * Proper CSS
+  * Mounting filesystem option 
 
 * Random ideas:
   * Custom remote pathspec
