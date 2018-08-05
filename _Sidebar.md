@@ -2,7 +2,7 @@
 
 **[Install Guide](https://github.com/maurermj08/efetch/wiki/Install-Guide)**
 
-**[Quick Start](https://github.com/maurermj08/efetch/wiki/Quick Start)**
+**[Quick Start](https://github.com/maurermj08/efetch/wiki/Quick-Start)**
 
 **[Troubleshooting](https://github.com/maurermj08/efetch/wiki/Troubleshooting)**
 
