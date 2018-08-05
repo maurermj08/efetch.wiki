@@ -1,10 +1,10 @@
-#Plugins
+# Plugins
 
 The majority of Efetch's functionality comes from plugins. Efetch has two types of plugins python plugins and YAML plugins. Python plugins are generally more complex plugins that may not require caching the file. Adding a new python plugin requires restarting Efetch. The YAML plugins can be created quickly by editing the Efetch plugin config file, /etc/efetch_plugins.yml. Efetch will automatically check for updates to this file.
 
-##Python Plugin
+## Python Plugin
 
-###Python Core Plugins
+### Python Core Plugins
 These plugins are required for **efetch** to work properly and come with **efetch** by default.
 
 | Plugin        | Name           | Description                                     | Requirements                        |
@@ -49,10 +49,10 @@ These plugins are all the experimental plugins that come with **efetch** by defa
 | fa_exifmap | Exif Map |  Shows GPS location of image on Google Maps              | Google Maps API Key (to embed)     |
 | fa_image_ocr | Image OCR | Runs OCR on an image and displays the text      | tesseract-ocr (apt-get) pytesseract (pip)|
 
-#YAML Plugins
+# YAML Plugins
 YAML plugins can be found in the /etc/efetch_plugins.yml file. All these plugins require caching the file. For more information see the **[YAML Plugins Page](https://github.com/maurermj08/efetch/wiki/YAML-Plugins)**.
 
-#Plugin Wish List
+# Plugin Wish List
 Below is a list of all the created and wanted plugins for Efetch. (OLD NEEDS UPDATED)
 
 | Plugin        | Linux       | Windows      | Pure Python|
