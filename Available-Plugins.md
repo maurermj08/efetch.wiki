@@ -15,7 +15,7 @@ These plugins are required for **efetch** to work properly and come with **efetc
 |  preview   | Preview        |  Previews a file                                | Browser supported files (ie pdf jpg)|
 |  thumbnail | Thumbnail      |  Returns a thumbnail or icon of the file        | None                  |
 
-###Python Plugins
+### Python Plugins
 These plugins are all the non-experimental plugins that come with **efetch** by default.
 
 | Plugin        | Name           | Description                                     | Requirements                        |
