@@ -6,6 +6,8 @@
 
 **[Troubleshooting](https://github.com/maurermj08/efetch/wiki/Troubleshooting)**
 
+**[Docker](https://github.com/maurermj08/efetch/wiki/Docker)**
+
 **[Plugins](https://github.com/maurermj08/efetch/wiki/Available-Plugins)**
 
 **[Test Cases](https://github.com/maurermj08/efetch/wiki/Test-Cases)**
