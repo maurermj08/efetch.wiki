@@ -8,7 +8,7 @@ Evidence Fetcher (efetch) is a web-based file explorer, viewer, and analyzer. Ef
 # Beta 0.4.0 is here!
 The newest version of **efetch** focuses on **ease of use** and **user experience**. The biggest difference is **efetch** can be used to navigate directly to an evidence file! No need to enter a **pathspec** manually. 
 
-To get started please checkout the **[Install](https://github.com/maurermj08/efetch/wiki/Install-Guide)** and **[Quick Start](https://github.com/maurermj08/efetch/wiki/Quick Start)** guides!
+To get started please checkout the **[Install](https://github.com/maurermj08/efetch/wiki/Install-Guide)** and **[Quick Start](https://github.com/maurermj08/efetch/wiki/Quick-Start)** guides!
 
 Navigating evidence with **efetch** is very simple:
 ![efetch_pathspec_viewer](https://cloud.githubusercontent.com/assets/13810976/19585127/e1bb1e08-9717-11e6-8fcf-069be4b4957c.gif)
