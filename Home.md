@@ -5,6 +5,9 @@ Evidence Fetcher (efetch) is a web-based file explorer, viewer, and analyzer. Ef
 
 **Efetch** is a great tool for performing quick triage on a wide range of evidence files. No need to Google how to mount a VMDK or VHD, simply navigate to the file and open it! Then from there navigate to any file you want to view inside that image! Have to run bash a command or a python script on a specific file in that evidence? Just add it to the YAML plugin file and refresh the pages!
 
+# Beta 0.5.0 is coming soon!
+This version includes an updated user interface, additional YAML plugin features, file upload support, and a powerful Ubuntu 16.04 docker image. Plugins are now categorized and searchable. 
+
 # Beta 0.4.0 is here!
 The newest version of **efetch** focuses on **ease of use** and **user experience**. The biggest difference is **efetch** can be used to navigate directly to an evidence file! No need to enter a **pathspec** manually. 
 
